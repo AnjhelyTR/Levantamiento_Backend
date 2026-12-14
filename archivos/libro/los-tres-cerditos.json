@@ -1,0 +1,78 @@
+{
+  "titulo": "Los tres cerditos",
+  "paginas": [
+    "Una mama cerda tuvo tres hijos y les dijo: «Ahora es hora de construir sus propias casas».",
+    "El primer cerdito era perezoso y construyo su casa de paja. El segundo la construyo de madera, tambien muy rapido.",
+    "El tercer cerdito trabaj duro y tardo semanas en construir su casa de ladrillos, aunque sus hermanos se rieron de el.",
+    "Un dia llego el lobo y sopló con todas sus fuerzas. La casa de paja volo y el cerdito huyo a la casa de madera; el lobo tambien la sople y la derribo.",
+    "Los dos cerditos corrieron a la casa de ladrillos. El lobo sopló y sopló, pero no pudo derribarla. Desde entonces, los tres cerditos valoraron el esfuerzo."
+  ],
+  "cuestionario": {
+    "titulo": "Los tres cerditos: ¿qué entendiste?",
+    "preguntas": [
+      {
+        "enunciado": "¿De que materiales eran las casas?",
+        "opciones": [
+          {
+            "texto": "De paja, madera y ladrillos",
+            "es_correcta": true
+          },
+          {
+            "texto": "De piedra, hierro y oro",
+            "es_correcta": false
+          },
+          {
+            "texto": "De carton",
+            "es_correcta": false
+          },
+          {
+            "texto": "De hojas",
+            "es_correcta": false
+          }
+        ]
+      },
+      {
+        "enunciado": "¿Por que el lobo no pudo entrar a la tercera casa?",
+        "opciones": [
+          {
+            "texto": "Porque estaba cerrada con llave",
+            "es_correcta": false
+          },
+          {
+            "texto": "Porque era de ladrillos y resistio el soplido",
+            "es_correcta": true
+          },
+          {
+            "texto": "Porque el cerdito no estaba ahi",
+            "es_correcta": false
+          },
+          {
+            "texto": "Porque el lobo tenia miedo",
+            "es_correcta": false
+          }
+        ]
+      },
+      {
+        "enunciado": "¿Cual es la leccion del cuento?",
+        "opciones": [
+          {
+            "texto": "Hay que reirse de los demas",
+            "es_correcta": false
+          },
+          {
+            "texto": "La paja es mejor que el ladrillo",
+            "es_correcta": false
+          },
+          {
+            "texto": "El esfuerzo y el trabajo dan buenos resultados",
+            "es_correcta": true
+          },
+          {
+            "texto": "Los lobos son amables",
+            "es_correcta": false
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "titulo": "El viaje de una gota de agua",
+  "paginas": [
+    "Habia una vez una gota de agua que vivia en el mar, entre olas y peces de colores. Un dia caluroso, el sol la hizo subir muy despacio.",
+    "La gota se convirtio en vapor y formo una nube junto a millones de gotas mas. Juntas viajaron por el cielo empujadas por el viento.",
+    "De la nube cayo como lluvia sobre montanas y bosques. La gota bajo por una ladera hasta llegar a un rio cristalino.",
+    "El rio la llevo hasta un embalse, y de ahi tuberia hasta las casas: la gota salio de un grifo para que una niña se lavara las manos.",
+    "Despues de vuelta al mar, la gota comprendio que el agua nunca se acaba: solo cambia de forma y de lugar una y otra vez."
+  ],
+  "cuestionario": {
+    "titulo": "El viaje de una gota de agua: ¿qué entendiste?",
+    "preguntas": [
+      {
+        "enunciado": "¿Que le paso a la gota de agua con el calor del sol?",
+        "opciones": [
+          {
+            "texto": "Se convirtio en vapor y subio al cielo",
+            "es_correcta": true
+          },
+          {
+            "texto": "Se convirtio en hielo",
+            "es_correcta": false
+          },
+          {
+            "texto": "Se quedo quieta en el mar",
+            "es_correcta": false
+          },
+          {
+            "texto": "Se volvio arena",
+            "es_correcta": false
+          }
+        ]
+      },
+      {
+        "enunciado": "¿Por que la gota cayo del cielo como lluvia?",
+        "opciones": [
+          {
+            "texto": "Porque el viento la empujo hacia el mar",
+            "es_correcta": false
+          },
+          {
+            "texto": "Porque las nubes se enfrian y sueltan las gotas",
+            "es_correcta": true
+          },
+          {
+            "texto": "Porque un pez la hallo",
+            "es_correcta": false
+          },
+          {
+            "texto": "Porque el rio la subio",
+            "es_correcta": false
+          }
+        ]
+      },
+      {
+        "enunciado": "¿Cual es la leccion del cuento?",
+        "opciones": [
+          {
+            "texto": "El agua se acaba si la usamos mucho",
+            "es_correcta": false
+          },
+          {
+            "texto": "La lluvia es salada",
+            "es_correcta": false
+          },
+          {
+            "texto": "El agua circula sin acabarse: cambia de forma y de lugar",
+            "es_correcta": true
+          },
+          {
+            "texto": "Los grifos fabrican agua nueva",
+            "es_correcta": false
+          }
+        ]
+      }
+    ]
+  }
+}

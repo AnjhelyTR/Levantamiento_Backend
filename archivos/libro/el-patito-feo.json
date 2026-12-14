@@ -1,0 +1,78 @@
+{
+  "titulo": "El patito feo",
+  "paginas": [
+    "En una granja vivia una mama pato con varios pollitos. Todos eran amarillos y bonitos, menos uno: era grande, gris y feo.",
+    "El patito gris no era querido. Sus hermanos se burlaban de el y hasta los otros animales lo evitaban. El pobre se sentia muy solo.",
+    "Cansado de las burlas, el patito gris se alejo de la granja y caminando durante muchos dias por campos y lagunas, sin encontrar a nadie que lo quisiera.",
+    "Llego el invierno. Con frio y hambre, el patito encontro al fin un lago donde otros cisnes lo recibieron con amabilidad.",
+    "Cuando llego la primavera, el patito miro su reflejo en el agua: ya no era un patito gris, sino un hermoso cisne. Desde entonces vivio feliz, orgulloso de ser el mismo."
+  ],
+  "cuestionario": {
+    "titulo": "El patito feo: ¿qué entendiste?",
+    "preguntas": [
+      {
+        "enunciado": "¿Por que el patito se sentia triste al principio?",
+        "opciones": [
+          {
+            "texto": "Porque no tenia comida",
+            "es_correcta": false
+          },
+          {
+            "texto": "Porque los demas se burlaban de el y no lo querian",
+            "es_correcta": true
+          },
+          {
+            "texto": "Porque vivia lejos del lago",
+            "es_correcta": false
+          },
+          {
+            "texto": "Porque no sabia nadar",
+            "es_correcta": false
+          }
+        ]
+      },
+      {
+        "enunciado": "¿A donde se fue el patito cuando estaba cansado de las burlas?",
+        "opciones": [
+          {
+            "texto": "A otro pueblo",
+            "es_correcta": false
+          },
+          {
+            "texto": "Al bosque oscuro",
+            "es_correcta": false
+          },
+          {
+            "texto": "Se alejo de la granja y camino por campos y lagunas",
+            "es_correcta": true
+          },
+          {
+            "texto": "A la casa del granjero",
+            "es_correcta": false
+          }
+        ]
+      },
+      {
+        "enunciado": "¿En que se convirtio el patito al final?",
+        "opciones": [
+          {
+            "texto": "En un hermoso cisne",
+            "es_correcta": true
+          },
+          {
+            "texto": "En un pato blanco",
+            "es_correcta": false
+          },
+          {
+            "texto": "En un lago",
+            "es_correcta": false
+          },
+          {
+            "texto": "En un cisne gris",
+            "es_correcta": false
+          }
+        ]
+      }
+    ]
+  }
+}

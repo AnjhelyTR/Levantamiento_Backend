@@ -1,0 +1,78 @@
+{
+  "titulo": "La semilla mágica",
+  "paginas": [
+    "Lola encontro en el sendero una semilla pequeña y brillante, como si brillara una estrella adentro. Nadie del pueblo supo que arbol era.",
+    "La semillita la sembró en un rincon del jardin y la regó cada manana. A los pocos dias broto un tallo verde que olia a miel.",
+    "La planta crecio en una sola noche hasta el techo de la casa. Tenia hojas de colores que cantaban suavemente cuando soplaba el viento.",
+    "En las hojas crecieron frutas con formas de animales: peces, ranas y hasta un pequeño leon de juguete hecho de azucar.",
+    "Lola compartio las frutas con todo el pueblo y comprendio que las cosas maravillosas aparecen cuando se tiene cuidado y paciencia."
+  ],
+  "cuestionario": {
+    "titulo": "La semilla mágica: ¿qué entendiste?",
+    "preguntas": [
+      {
+        "enunciado": "¿Donde encontro Lola la semilla?",
+        "opciones": [
+          {
+            "texto": "En el fondo del mar",
+            "es_correcta": false
+          },
+          {
+            "texto": "En el sendero, pequeña y brillante",
+            "es_correcta": true
+          },
+          {
+            "texto": "En una tienda",
+            "es_correcta": false
+          },
+          {
+            "texto": "Dentro de una fruta",
+            "es_correcta": false
+          }
+        ]
+      },
+      {
+        "enunciado": "¿Que paso cuando Lola rego la semilla?",
+        "opciones": [
+          {
+            "texto": "No paso nada",
+            "es_correcta": false
+          },
+          {
+            "texto": "Broto un planto que olia a miel",
+            "es_correcta": true
+          },
+          {
+            "texto": "La semilla desaparecio",
+            "es_correcta": false
+          },
+          {
+            "texto": "Llovio en toda la ciudad",
+            "es_correcta": false
+          }
+        ]
+      },
+      {
+        "enunciado": "¿Que aprendio Lola al compartir las frutas?",
+        "opciones": [
+          {
+            "texto": "Que debe esconder sus cosas",
+            "es_correcta": false
+          },
+          {
+            "texto": "Que las frutas no valen nada",
+            "es_correcta": false
+          },
+          {
+            "texto": "Que lo maravilloso aparece con cuidado y paciencia",
+            "es_correcta": true
+          },
+          {
+            "texto": "Que no hay que regar plantas",
+            "es_correcta": false
+          }
+        ]
+      }
+    ]
+  }
+}

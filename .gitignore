@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Entorno (configuracion de la base de datos): se crea a mano, no se versiona
+.env
+
+# Libros que suben los docentes (PDF y texto); no se versionan
+archivos/subido/
